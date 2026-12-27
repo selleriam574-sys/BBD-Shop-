@@ -1,0 +1,11 @@
+name = "solis-goods"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "dist"
+
+# Optional: Bind your Cloudflare D1 database directly inside the Cloudflare Pages
+# dashboard under Settings -> Functions -> D1 database bindings (Binding name: DB).
+# Or uncomment below with your real database_id:
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "solis-goods-db"
+# database_id = "YOUR_CLOUDFLARE_D1_DATABASE_ID"

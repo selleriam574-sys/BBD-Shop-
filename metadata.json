@@ -1,0 +1,6 @@
+{
+  "name": "Solis Goods",
+  "description": "Curated homeware and lifestyle storefront with dedicated product and menu pages, live location delivery, editable payment methods, customer profiles, and admin order label printing powered by Cloudflare D1.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
